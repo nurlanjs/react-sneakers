@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/react-sneakers/static/css/main.9f208e7d.css",
+    "main.js": "/react-sneakers/static/js/main.d08b9464.js",
+    "index.html": "/react-sneakers/index.html",
+    "main.9f208e7d.css.map": "/react-sneakers/static/css/main.9f208e7d.css.map",
+    "main.d08b9464.js.map": "/react-sneakers/static/js/main.d08b9464.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.9f208e7d.css",
+    "static/js/main.d08b9464.js"
+  ]
+}
